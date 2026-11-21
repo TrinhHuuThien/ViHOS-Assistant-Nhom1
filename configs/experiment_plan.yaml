@@ -1,0 +1,30 @@
+seed: 42
+official_data:
+  train: data/raw/vihos/train.csv
+  dev: data/raw/vihos/dev.csv
+  test: data/raw/vihos/test.csv
+hard_negatives:
+  train: data/hard_negatives/train.csv
+  dev: data/hard_negatives/dev.csv
+  test: data/hard_negatives/test.csv
+  train_oversampling: 3
+tfidf:
+  word_ngram: [1, 2]
+  char_ngram: [3, 5]
+  c_grid: [0.5, 1.0, 2.0]
+crf:
+  labels: [O, B-HOS, I-HOS]
+transformer:
+  checkpoint: uitnlp/visobert
+  max_length: 128
+  epochs: 3
+  batch_size: 2
+  gradient_accumulation_steps: 8
+  learning_rate: 0.00002
+  threshold_grid: [0.30, 0.35, 0.40, 0.45, 0.50, 0.55, 0.60, 0.65, 0.70]
+selection_policy:
+  checkpoint_score: official_dev_char_f1 - 0.10 * challenge_dev_false_positive_rate
+  threshold_score: official_dev_char_f1 - 0.10 * challenge_dev_false_positive_rate
+  final_evaluation: [official_test, challenge_test]
+  no_test_tuning: true
+

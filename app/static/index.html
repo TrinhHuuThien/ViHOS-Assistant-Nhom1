@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ViHOS Contextual Lab</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="hero">
+      <div class="eyebrow">NHÓM 1 · XỬ LÝ NGÔN NGỮ TỰ NHIÊN</div>
+      <h1>ViHOS <span>Contextual Lab</span></h1>
+      <p>Phát hiện và định vị cụm từ thù ghét hoặc xúc phạm dựa trên ngữ cảnh tiếng Việt.</p>
+      <div class="status"><i id="statusDot"></i><span id="statusText">Đang kiểm tra mô hình…</span></div>
+    </header>
+
+    <main>
+      <section class="panel input-panel">
+        <div class="panel-head">
+          <div>
+            <div class="step">01 · INPUT</div>
+            <h2>Phân tích bình luận</h2>
+          </div>
+          <label class="model-select">Mô hình
+            <select id="modelSelect"></select>
+          </label>
+        </div>
+        <textarea id="textInput" placeholder="Nhập bình luận tiếng Việt…">Mày có mang tiền không cho tao vay với</textarea>
+        <div class="actions">
+          <span id="counter">40 / 2000</span>
+          <button id="compareButton" class="ghost">So sánh tất cả</button>
+          <button id="analyzeButton">Phân tích <span>→</span></button>
+        </div>
+      </section>
+
+      <section id="resultPanel" class="panel result-panel hidden" aria-live="polite">
+        <div class="panel-head">
+          <div>
+            <div class="step">02 · OUTPUT</div>
+            <h2>Kết quả có giải thích</h2>
+          </div>
+          <div id="verdict" class="verdict">—</div>
+        </div>
+        <div id="highlightedText" class="highlighted-text"></div>
+        <div class="metric-grid">
+          <div><span>Mô hình</span><strong id="usedModel">—</strong></div>
+          <div><span>Số cụm từ</span><strong id="spanCount">0</strong></div>
+          <div><span>Thời gian</span><strong id="latency">—</strong></div>
+        </div>
+        <div id="spanList" class="span-list"></div>
+        <p class="caution">Điểm tin cậy là đầu ra của mô hình, không thay thế đánh giá của người kiểm duyệt.</p>
+      </section>
+
+      <section id="comparePanel" class="panel hidden">
+        <div class="step">03 · ABLATION</div>
+        <h2>So sánh các mô hình</h2>
+        <div id="comparison" class="comparison"></div>
+      </section>
+
+      <section class="examples">
+        <div class="step">CHALLENGE SET</div>
+        <h2>Thử nhanh các ngữ cảnh nhập nhằng</h2>
+        <div class="example-grid">
+          <button class="example">Mày nhớ đón tao ở cổng trường nhé.</button>
+          <button class="example">Mày đúng là đồ ngu.</button>
+          <button class="example">Con chó nhà mày dễ thương thật.</button>
+          <button class="example">Đừng nói chuyện kiểu mất dạy như vậy.</button>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
+

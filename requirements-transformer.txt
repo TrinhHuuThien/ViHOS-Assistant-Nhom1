@@ -1,0 +1,7 @@
+-r requirements.txt
+torch>=2.4,<3
+transformers>=4.45,<5
+sentencepiece>=0.2,<1
+safetensors>=0.4,<1
+protobuf>=7.36.1,<8
+

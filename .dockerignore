@@ -1,0 +1,11 @@
+.venv
+.hf_cache
+.tmp
+**/__pycache__
+.git
+data
+models/*
+!models/visobert_context_final
+models/visobert_context_final/*
+!models/visobert_context_final/best
+dist

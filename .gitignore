@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.hf_cache/
+.test-deps/
+dist/
+*.zip
+*.rar
+.env
+.env.*
+/models/
+/data/raw/
+/data/hard_negatives/

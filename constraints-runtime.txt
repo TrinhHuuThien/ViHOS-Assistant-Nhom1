@@ -1,0 +1,14 @@
+# Versions from the existing project environment, important for joblib compatibility.
+numpy==2.5.4
+scikit-learn==1.9.1
+scipy==1.18.1
+joblib==1.6.0
+sklearn-crfsuite==0.5.0
+python-crfsuite==0.9.12
+transformers==4.57.6
+tokenizers==0.22.2
+sentencepiece==0.2.3
+protobuf==7.36.2
+fastapi==0.162.1
+starlette==1.10.0
+httpx==0.28.1

@@ -1,0 +1,164 @@
+{
+  "tfidf_word": {
+    "task": "sentence_classification",
+    "test": {
+      "accuracy": 0.8598553345388789,
+      "precision": 0.8686274509803922,
+      "recall": 0.8342749529190208,
+      "f1": 0.851104707012488,
+      "roc_auc": 0.9356276099238515
+    },
+    "description": "Word n-gram (1,2) + Logistic Regression"
+  },
+  "tfidf_char": {
+    "task": "sentence_classification",
+    "test": {
+      "accuracy": 0.8679927667269439,
+      "precision": 0.8888888888888888,
+      "recall": 0.8286252354048964,
+      "f1": 0.8576998050682261,
+      "roc_auc": 0.9434176696962253
+    },
+    "description": "Char_wb n-gram (3,5) + Logistic Regression"
+  },
+  "tfidf_combined": {
+    "task": "sentence_classification",
+    "test": {
+      "accuracy": 0.8770343580470162,
+      "precision": 0.8942115768463074,
+      "recall": 0.8436911487758946,
+      "f1": 0.8682170542635659,
+      "roc_auc": 0.9500990747564071
+    },
+    "description": "Word + Char_wb + Logistic Regression (Gốc)"
+  },
+  "tfidf_word_linearsvc": {
+    "task": "sentence_classification",
+    "test": {
+      "accuracy": 0.8770343580470162,
+      "precision": 0.8776290630975143,
+      "recall": 0.864406779661017,
+      "f1": 0.8709677419354839,
+      "roc_auc": 0.941084090723
+    },
+    "description": "Word n-gram (1,2) + LinearSVC"
+  },
+  "tfidf_char_linearsvc": {
+    "task": "sentence_classification",
+    "test": {
+      "accuracy": 0.879746835443038,
+      "precision": 0.8901960784313725,
+      "recall": 0.8549905838041432,
+      "f1": 0.8722382324687801,
+      "roc_auc": 0.9494309342503889
+    },
+    "description": "Char_wb n-gram (3,5) + LinearSVC"
+  },
+  "tfidf_combined_linearsvc": {
+    "task": "sentence_classification",
+    "test": {
+      "accuracy": 0.8924050632911392,
+      "precision": 0.903921568627451,
+      "recall": 0.8681732580037664,
+      "f1": 0.8856868395773295,
+      "roc_auc": 0.9535675100302956
+    },
+    "description": "Word + Char_wb + LinearSVC"
+  },
+  "tfidf_pyvi_word": {
+    "task": "sentence_classification",
+    "test": {
+      "accuracy": 0.8544303797468354,
+      "precision": 0.8685258964143426,
+      "recall": 0.8210922787193974,
+      "f1": 0.8441432720232332,
+      "roc_auc": 0.9274952919020716
+    },
+    "description": "PyVi Word n-gram + Logistic Regression"
+  },
+  "tfidf_pyvi_combined": {
+    "task": "sentence_classification",
+    "test": {
+      "accuracy": 0.879746835443038,
+      "precision": 0.898,
+      "recall": 0.8455743879472694,
+      "f1": 0.8709990300678953,
+      "roc_auc": 0.9530500286579875
+    },
+    "description": "PyVi Word + Char_wb + Logistic Regression"
+  },
+  "tfidf_pyvi_word_linearsvc": {
+    "task": "sentence_classification",
+    "test": {
+      "accuracy": 0.8634719710669078,
+      "precision": 0.87109375,
+      "recall": 0.839924670433145,
+      "f1": 0.8552253116011506,
+      "roc_auc": 0.9324310161303528
+    },
+    "description": "PyVi Word n-gram + LinearSVC"
+  },
+  "tfidf_pyvi_combined_linearsvc": {
+    "task": "sentence_classification",
+    "test": {
+      "accuracy": 0.8806509945750453,
+      "precision": 0.8904109589041096,
+      "recall": 0.8568738229755178,
+      "f1": 0.8733205374280231,
+      "roc_auc": 0.9553557684434618
+    },
+    "description": "PyVi Word + Char_wb + LinearSVC (Đề xuất)"
+  },
+  "crf_bio": {
+    "task": "span_detection",
+    "test": {
+      "samples": 1106,
+      "char_precision": 0.7288954502751308,
+      "char_recall": 0.5864377497030558,
+      "char_f1": 0.6499521302058401,
+      "mean_sentence_f1": 0.8021166694903784,
+      "exact_match": 0.6265822784810127,
+      "sentence_accuracy": 0.906871609403255,
+      "sentence_precision": 0.9037735849056604,
+      "sentence_recall": 0.9020715630885122,
+      "sentence_f1": 0.9029217719132894,
+      "clean_count": 575,
+      "false_positive_clean": 51,
+      "false_positive_rate": 0.08869565217391304
+    }
+  },
+  "visobert_context_final": {
+    "task": "contextual_span_detection",
+    "test": {
+      "samples": 1106,
+      "char_precision": 0.647565873249094,
+      "char_recall": 0.7138537954864486,
+      "char_f1": 0.67909604519774,
+      "mean_sentence_f1": 0.7999155237833724,
+      "exact_match": 0.5108499095840868,
+      "sentence_accuracy": 0.9168173598553345,
+      "sentence_precision": 0.9012797074954296,
+      "sentence_recall": 0.928436911487759,
+      "sentence_f1": 0.9146567717996289,
+      "clean_count": 575,
+      "false_positive_clean": 54,
+      "false_positive_rate": 0.09391304347826086
+    },
+    "challenge_test": {
+      "samples": 20,
+      "char_precision": 0.6623376623376623,
+      "char_recall": 0.8947368421052632,
+      "char_f1": 0.7611940298507462,
+      "mean_sentence_f1": 0.9216387959866221,
+      "exact_match": 0.7,
+      "sentence_accuracy": 1.0,
+      "sentence_precision": 1.0,
+      "sentence_recall": 1.0,
+      "sentence_f1": 1.0,
+      "clean_count": 13,
+      "false_positive_clean": 0,
+      "false_positive_rate": 0.0
+    },
+    "threshold": 0.3
+  }
+}
