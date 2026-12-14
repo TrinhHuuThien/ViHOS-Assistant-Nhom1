@@ -72,7 +72,7 @@ class ViSoBERTPredictor:
         for span in spans:
             scores = [char_scores[index] for index in range(span["start"], span["end"]) if index in char_scores]
             span["confidence"] = round(float(np.mean(scores)), 6) if scores else 0.0
-        maximum_hos = max((1.0 - float(row[0]) for row in probabilities), default=0.0)
+        maximum_hos = max((1.0 - float(row[0]) for row, (a, b) in zip(probabilities, offsets) if b > a), default=0.0)
         return {
             "text": text,
             "truncated": input_token_count > self.max_length,

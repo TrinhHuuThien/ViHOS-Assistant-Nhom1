@@ -1,0 +1,125 @@
+{
+  "model_name": "models\\visobert_hard_negative\\best",
+  "threshold": 0.5,
+  "max_length": 96,
+  "seed": 42,
+  "hard_negative_train": "data\\hard_negatives\\train.csv",
+  "hard_negative_repeats": 10,
+  "selection_policy": "official_dev_char_f1 - 0.10 * challenge_dev_false_positive_rate",
+  "train_samples": 10194,
+  "device_used": "cuda",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.22439320944674454,
+      "dev_at_0_5": {
+        "samples": 1106,
+        "char_precision": 0.6532713055528061,
+        "char_recall": 0.6556725610967614,
+        "char_f1": 0.6544697307749517,
+        "mean_sentence_f1": 0.8107041468331303,
+        "exact_match": 0.5117540687160941,
+        "sentence_accuracy": 0.9349005424954792,
+        "sentence_precision": 0.926605504587156,
+        "sentence_recall": 0.9404096834264432,
+        "sentence_f1": 0.933456561922366,
+        "clean_count": 569,
+        "false_positive_clean": 40,
+        "false_positive_rate": 0.070298769771529
+      },
+      "challenge_dev_at_0_5": {
+        "samples": 15,
+        "char_precision": 0.4523809523809524,
+        "char_recall": 0.926829268292683,
+        "char_f1": 0.608,
+        "mean_sentence_f1": 0.6597339967522523,
+        "exact_match": 0.4,
+        "sentence_accuracy": 0.7333333333333333,
+        "sentence_precision": 0.5555555555555556,
+        "sentence_recall": 1.0,
+        "sentence_f1": 0.7142857142857143,
+        "clean_count": 10,
+        "false_positive_clean": 4,
+        "false_positive_rate": 0.4
+      },
+      "selection_score": 0.6144697307749517
+    }
+  ],
+  "evaluation": {
+    "dev": {
+      "samples": 1106,
+      "char_precision": 0.6532713055528061,
+      "char_recall": 0.6556725610967614,
+      "char_f1": 0.6544697307749517,
+      "mean_sentence_f1": 0.8107041468331303,
+      "exact_match": 0.5117540687160941,
+      "sentence_accuracy": 0.9349005424954792,
+      "sentence_precision": 0.926605504587156,
+      "sentence_recall": 0.9404096834264432,
+      "sentence_f1": 0.933456561922366,
+      "clean_count": 569,
+      "false_positive_clean": 40,
+      "false_positive_rate": 0.070298769771529
+    },
+    "challenge_dev": {
+      "samples": 15,
+      "char_precision": 0.4523809523809524,
+      "char_recall": 0.926829268292683,
+      "char_f1": 0.608,
+      "mean_sentence_f1": 0.6597339967522523,
+      "exact_match": 0.4,
+      "sentence_accuracy": 0.7333333333333333,
+      "sentence_precision": 0.5555555555555556,
+      "sentence_recall": 1.0,
+      "sentence_f1": 0.7142857142857143,
+      "clean_count": 10,
+      "false_positive_clean": 4,
+      "false_positive_rate": 0.4
+    },
+    "test": {
+      "samples": 1106,
+      "char_precision": 0.655040707608805,
+      "char_recall": 0.7037037037037037,
+      "char_f1": 0.6785007808433109,
+      "mean_sentence_f1": 0.8023818673053452,
+      "exact_match": 0.5126582278481012,
+      "sentence_accuracy": 0.9195298372513563,
+      "sentence_precision": 0.9077490774907749,
+      "sentence_recall": 0.9265536723163842,
+      "sentence_f1": 0.9170549860205033,
+      "clean_count": 575,
+      "false_positive_clean": 50,
+      "false_positive_rate": 0.08695652173913043
+    },
+    "challenge_test": {
+      "samples": 20,
+      "char_precision": 0.5094339622641509,
+      "char_recall": 0.9473684210526315,
+      "char_f1": 0.6625766871165644,
+      "mean_sentence_f1": 0.6820460358056267,
+      "exact_match": 0.45,
+      "sentence_accuracy": 0.75,
+      "sentence_precision": 0.5833333333333334,
+      "sentence_recall": 1.0,
+      "sentence_f1": 0.7368421052631579,
+      "clean_count": 13,
+      "false_positive_clean": 5,
+      "false_positive_rate": 0.38461538461538464
+    }
+  },
+  "test_error_categories": {
+    "exact": 567,
+    "partial_extra": 266,
+    "missed_all": 39,
+    "boundary_shift": 152,
+    "false_positive_clean": 50,
+    "partial_missing": 29,
+    "wrong_location": 3
+  },
+  "challenge_error_categories": {
+    "false_positive_clean": 5,
+    "exact": 9,
+    "partial_extra": 5,
+    "boundary_shift": 1
+  }
+}

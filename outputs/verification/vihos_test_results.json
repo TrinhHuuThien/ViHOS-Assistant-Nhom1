@@ -1,0 +1,88 @@
+{
+  "run": "20261214T124855Z-02f093",
+  "dataset": "data/raw/vihos/test.csv",
+  "data_sha256": "0c8d09f1e9d649ac206619a717610e805001c4e74d13325f16b931ddd43c3cd8",
+  "model_files": {
+    "models/baselines/crf.joblib": "1601afdf67af1f41010c2723fb071348f701ef09c669895a37396031d122d3a0",
+    "models/visobert_context_final/best/config.json": "7e6d264e97596bfd02a198a5f3cbff3a4a4385877ed017e9229fb0eb58d23629",
+    "models/visobert_context_final/best/model.safetensors": "4c2d4c11b1299bfa397fb4c796004ffc0e16eaa0c9ca940dec35a6eca2017733",
+    "models/visobert_context_final/best/sentencepiece.bpe.model": "02aaf05cda4db99e86b7c76eba6258867ce4d043da0fed19c87a7d46c8b53a65",
+    "models/visobert_context_final/best/special_tokens_map.json": "66715ae6a0dd4aff4fe228bcaaccac6e52c83fd0ba80992c2be7d0e43b362307",
+    "models/visobert_context_final/best/tokenizer.json": "266e764bbc7de384750a32188c14990fc0a7dce1e145f9a81d8938874f4e27ca",
+    "models/visobert_context_final/best/tokenizer_config.json": "021b2bdf1b764662c20c1588fd75a9f4907037130651f1d81c02b8ed6541126d",
+    "models/visobert_context_final/best/vihos_metadata.json": "74f9c569e185dcaf7d42c77a80e2903d43f5f2daf31f65249d47605bdd3fc029"
+  },
+  "python": "3.12.14",
+  "packages": {
+    "scikit-learn": "1.9.1",
+    "sklearn-crfsuite": "0.5.0",
+    "python-crfsuite": "0.9.12",
+    "regex": "2026.11.19",
+    "torch": "2.7.1+cpu",
+    "transformers": "4.57.6",
+    "tokenizers": "0.22.2"
+  },
+  "config": {
+    "threshold": 0.3,
+    "max_length": 96,
+    "device": "cpu"
+  },
+  "models": {
+    "crf_bio": {
+      "samples": 1106,
+      "char_precision": 0.7288954502751308,
+      "char_recall": 0.5864377497030558,
+      "char_f1": 0.6499521302058401,
+      "mean_sentence_f1": 0.8021166694903784,
+      "exact_match": 0.6265822784810127,
+      "sentence_accuracy": 0.906871609403255,
+      "sentence_precision": 0.9037735849056604,
+      "sentence_recall": 0.9020715630885122,
+      "sentence_f1": 0.9029217719132894,
+      "clean_count": 575,
+      "false_positive_clean": 51,
+      "false_positive_rate": 0.08869565217391304,
+      "gold_chars": 9261,
+      "predicted_chars": 7451,
+      "overlap_chars": 5431,
+      "error_categories": {
+        "exact": 693,
+        "partial_extra": 90,
+        "missed_all": 52,
+        "boundary_shift": 80,
+        "false_positive_clean": 51,
+        "partial_missing": 132,
+        "wrong_location": 8
+      },
+      "truncated": 0
+    },
+    "visobert_context_final": {
+      "samples": 1106,
+      "char_precision": 0.647565873249094,
+      "char_recall": 0.7138537954864486,
+      "char_f1": 0.67909604519774,
+      "mean_sentence_f1": 0.7999155237833724,
+      "exact_match": 0.5108499095840868,
+      "sentence_accuracy": 0.9168173598553345,
+      "sentence_precision": 0.9012797074954296,
+      "sentence_recall": 0.928436911487759,
+      "sentence_f1": 0.9146567717996289,
+      "clean_count": 575,
+      "false_positive_clean": 54,
+      "false_positive_rate": 0.09391304347826086,
+      "gold_chars": 9261,
+      "predicted_chars": 10209,
+      "overlap_chars": 6611,
+      "error_categories": {
+        "exact": 565,
+        "partial_extra": 268,
+        "missed_all": 38,
+        "boundary_shift": 153,
+        "false_positive_clean": 54,
+        "partial_missing": 26,
+        "wrong_location": 2
+      },
+      "truncated": 1
+    }
+  }
+}

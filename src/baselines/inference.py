@@ -11,10 +11,10 @@ from src.data.processing import chars_from_offsets_and_labels, indices_to_spans,
 
 
 class BaselinePredictor:
-    def __init__(self, model_dir: str | Path):
+    def __init__(self, model_dir: str | Path, *, load_tfidf=True):
         self.model_dir = Path(model_dir)
         self.tfidf_models = {}
-        for kind in EXPERIMENT_CONFIGS:
+        for kind in (EXPERIMENT_CONFIGS if load_tfidf else ()):
             path = self.model_dir / f"tfidf_{kind}.joblib"
             if path.exists():
                 self.tfidf_models[kind] = joblib.load(path)

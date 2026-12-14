@@ -1,0 +1,82 @@
+{
+  "run": "20261214T124855Z-02f093",
+  "dataset": "data/hard_negatives/test.csv",
+  "data_sha256": "34b3a4d67ae16b6adc8e75489cfdda91a89aafec701b3287bb07b993d576a774",
+  "model_files": {
+    "models/baselines/crf.joblib": "1601afdf67af1f41010c2723fb071348f701ef09c669895a37396031d122d3a0",
+    "models/visobert_context_final/best/config.json": "7e6d264e97596bfd02a198a5f3cbff3a4a4385877ed017e9229fb0eb58d23629",
+    "models/visobert_context_final/best/model.safetensors": "4c2d4c11b1299bfa397fb4c796004ffc0e16eaa0c9ca940dec35a6eca2017733",
+    "models/visobert_context_final/best/sentencepiece.bpe.model": "02aaf05cda4db99e86b7c76eba6258867ce4d043da0fed19c87a7d46c8b53a65",
+    "models/visobert_context_final/best/special_tokens_map.json": "66715ae6a0dd4aff4fe228bcaaccac6e52c83fd0ba80992c2be7d0e43b362307",
+    "models/visobert_context_final/best/tokenizer.json": "266e764bbc7de384750a32188c14990fc0a7dce1e145f9a81d8938874f4e27ca",
+    "models/visobert_context_final/best/tokenizer_config.json": "021b2bdf1b764662c20c1588fd75a9f4907037130651f1d81c02b8ed6541126d",
+    "models/visobert_context_final/best/vihos_metadata.json": "74f9c569e185dcaf7d42c77a80e2903d43f5f2daf31f65249d47605bdd3fc029"
+  },
+  "python": "3.12.14",
+  "packages": {
+    "scikit-learn": "1.9.1",
+    "sklearn-crfsuite": "0.5.0",
+    "python-crfsuite": "0.9.12",
+    "regex": "2026.11.19",
+    "torch": "2.7.1+cpu",
+    "transformers": "4.57.6",
+    "tokenizers": "0.22.2"
+  },
+  "config": {
+    "threshold": 0.3,
+    "max_length": 96,
+    "device": "cpu"
+  },
+  "models": {
+    "crf_bio": {
+      "samples": 20,
+      "char_precision": 0.3582089552238806,
+      "char_recall": 0.8421052631578947,
+      "char_f1": 0.5026178010471204,
+      "mean_sentence_f1": 0.42049665913796347,
+      "exact_match": 0.2,
+      "sentence_accuracy": 0.5,
+      "sentence_precision": 0.4117647058823529,
+      "sentence_recall": 1.0,
+      "sentence_f1": 0.5833333333333334,
+      "clean_count": 13,
+      "false_positive_clean": 10,
+      "false_positive_rate": 0.7692307692307693,
+      "gold_chars": 57,
+      "predicted_chars": 134,
+      "overlap_chars": 48,
+      "error_categories": {
+        "false_positive_clean": 10,
+        "exact": 4,
+        "boundary_shift": 2,
+        "partial_missing": 1,
+        "partial_extra": 3
+      },
+      "truncated": 0
+    },
+    "visobert_context_final": {
+      "samples": 20,
+      "char_precision": 0.6623376623376623,
+      "char_recall": 0.8947368421052632,
+      "char_f1": 0.7611940298507462,
+      "mean_sentence_f1": 0.9216387959866221,
+      "exact_match": 0.7,
+      "sentence_accuracy": 1.0,
+      "sentence_precision": 1.0,
+      "sentence_recall": 1.0,
+      "sentence_f1": 1.0,
+      "clean_count": 13,
+      "false_positive_clean": 0,
+      "false_positive_rate": 0.0,
+      "gold_chars": 57,
+      "predicted_chars": 77,
+      "overlap_chars": 51,
+      "error_categories": {
+        "exact": 14,
+        "partial_extra": 4,
+        "boundary_shift": 2
+      },
+      "truncated": 0
+    }
+  }
+}

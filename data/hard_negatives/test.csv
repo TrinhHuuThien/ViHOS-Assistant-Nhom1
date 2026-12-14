@@ -1,0 +1,21 @@
+﻿id,text,index_spans,source,split
+challenge-test-0000,Mày có mang tiền không cho tao vay với,[],curated_hard_negative,test
+challenge-test-0001,Tao để phần cơm của mày trong tủ lạnh rồi.,[],curated_hard_negative,test
+challenge-test-0002,Mày nhớ đón tao ở cổng trường nhé.,[],curated_hard_negative,test
+challenge-test-0003,Con chó nhà mày hôm nay được mấy tháng rồi?,[],curated_hard_negative,test
+challenge-test-0004,Mẹ mày bảo chiều nay sang nhà tao chơi.,[],curated_hard_negative,test
+challenge-test-0005,Tao với mày cùng làm phần mô hình nhé.,[],curated_hard_negative,test
+challenge-test-0006,Mày nói lại cho tao lịch học ngày mai với.,[],curated_hard_negative,test
+challenge-test-0007,Tao ghét việc phải chờ xe buýt lâu.,[],curated_hard_negative,test
+challenge-test-0008,Mày có muốn tao mua cà phê không?,[],curated_hard_negative,test
+challenge-test-0009,Ông gửi cho tôi bản báo cáo mới nhé.,[],curated_hard_negative,test
+challenge-test-0010,"Trong bài giảng, thầy lấy từ ngu làm ví dụ.",[],curated_hard_negative,test
+challenge-test-0011,Từ chó có thể chỉ một loài vật nuôi.,[],curated_hard_negative,test
+challenge-test-0012,Bạn ấy nói câu đó không nhằm xúc phạm ai.,[],curated_hard_negative,test
+challenge-test-0013,Mày là đồ vô dụng.,"[7, 8, 9, 10, 11, 12, 13, 14, 15, 16]",curated_hard_negative,test
+challenge-test-0014,"Đồ ngu, có thế cũng làm sai.","[0, 1, 2, 3, 4, 5]",curated_hard_negative,test
+challenge-test-0015,Cái thằng khốn nạn này.,"[10, 11, 12, 13, 14, 15, 16, 17]",curated_hard_negative,test
+challenge-test-0016,Mày đúng là ngu như bò.,"[12, 13, 14, 15, 16, 17, 18, 19, 20, 21]",curated_hard_negative,test
+challenge-test-0017,"Cút mẹ đi, tao không muốn nhìn thấy mày.","[0, 1, 2, 3, 4, 5, 6, 7, 8]",curated_hard_negative,test
+challenge-test-0018,Đừng có nói chuyện kiểu mất dạy như vậy.,"[24, 25, 26, 27, 28, 29, 30]",curated_hard_negative,test
+challenge-test-0019,Nó gọi người khác là con chó.,"[21, 22, 23, 24, 25, 26, 27]",curated_hard_negative,test

@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import os
 from pathlib import Path
 from threading import Lock
 
@@ -23,9 +24,21 @@ class ModelService:
         return models
 
     def checkpoint_ready(self, name: str) -> bool:
+        if os.environ.get("VIHOS_BASELINE_ONLY") == "1":
+            return False
         path = self.root / "models" / name / "best"
-        return all((path / filename).is_file() and (path / filename).stat().st_size > 0
-                   for filename in ("config.json", "tokenizer.json", "model.safetensors"))
+        return all(
+            (path / filename).is_file() and (path / filename).stat().st_size > 0
+            for filename in (
+                "config.json",
+                "tokenizer_config.json",
+                "model.safetensors",
+                "vihos_metadata.json",
+            )
+        ) and any(
+            (path / f).is_file() and (path / f).stat().st_size > 0
+            for f in ("tokenizer.json", "sentencepiece.bpe.model")
+        )
 
     def _get_transformer(self, name: str):
         with self._lock:
@@ -57,4 +70,3 @@ class ModelService:
             except Exception as exc:  # Keep comparison usable when one optional model fails.
                 results.append({"model": name, "error": str(exc)})
         return results
-

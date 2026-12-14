@@ -1,3 +1,4 @@
+# Defaults for a new training job, not recovered historical settings.
 seed: 42
 official_data:
   train: data/raw/vihos/train.csv
@@ -28,3 +29,17 @@ selection_policy:
   final_evaluation: [official_test, challenge_test]
   no_test_tuning: true
 
+paired_ablation:
+  encoder: uitnlp/visobert
+  revision: 80164d176be1df83c1c6ded102ae222efa10d6fb
+  encoder_frozen: true
+  shuffle_seeds: [17, 42, 73]
+  initialization_seed: 2026
+  ordinary_sample_seed: 2026
+  extra_clean_examples: 159
+  repeats: 4
+  batch_size: 32
+  epochs: 3
+  threshold: 0.5
+  learning_rate: 0.001
+  max_length: 96

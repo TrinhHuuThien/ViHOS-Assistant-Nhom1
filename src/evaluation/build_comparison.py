@@ -37,7 +37,7 @@ def build_comparison(root: Path) -> dict[str, object]:
                 "threshold": payload.get("threshold"),
             }
 
-    output = root / "outputs" / "model_comparison.json"
+    output = root / "outputs" / "runs" / "model_comparison.json"
     save_json(output, result)
     print(f"Saved: {output}")
     return result

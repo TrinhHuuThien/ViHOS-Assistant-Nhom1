@@ -37,6 +37,9 @@ def test_unknown_model_rejected():
 
 
 def test_svc_returns_margin_and_no_spans():
+    if "tfidf_combined_linearsvc" not in TestClient(app).get("/api/health").json()["available_models"]:
+        import pytest
+        pytest.skip("Needs TF-IDF weights")
     response = TestClient(app).post(
         "/api/predict", json={"text": "Xin chào", "model": "tfidf_combined_linearsvc"}
     )

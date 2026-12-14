@@ -1,0 +1,16 @@
+﻿id,text,index_spans,source,split
+challenge-dev-0000,Mày nhớ nộp bài cho thầy nhé.,[],curated_hard_negative,dev
+challenge-dev-0001,Tao gửi tài liệu cho mày qua email rồi.,[],curated_hard_negative,dev
+challenge-dev-0002,Mẹ mày khỏe chưa?,[],curated_hard_negative,dev
+challenge-dev-0003,Con chó nhà mày dễ thương thật.,[],curated_hard_negative,dev
+challenge-dev-0004,Tối nay mày đi ăn với tao không?,[],curated_hard_negative,dev
+challenge-dev-0005,Tao không hề có ý xúc phạm mày.,[],curated_hard_negative,dev
+challenge-dev-0006,Mày giúp tao kiểm tra lại đoạn code này nhé.,[],curated_hard_negative,dev
+challenge-dev-0007,Thầy nói không nên dùng từ ngu trong báo cáo.,[],curated_hard_negative,dev
+challenge-dev-0008,Ông cho tôi mượn sạc một lúc được không?,[],curated_hard_negative,dev
+challenge-dev-0009,Cậu gửi bài cho tớ trước tối nay nhé.,[],curated_hard_negative,dev
+challenge-dev-0010,Mày đúng là đồ ngu.,"[12, 13, 14, 15, 16, 17]",curated_hard_negative,dev
+challenge-dev-0011,"Cút đi, đừng làm phiền tao nữa.","[0, 1, 2, 3, 4, 5]",curated_hard_negative,dev
+challenge-dev-0012,Đúng là thằng khốn nạn.,"[8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]",curated_hard_negative,dev
+challenge-dev-0013,Nói chuyện ngu ngốc thật sự.,"[11, 12, 13, 14, 15, 16, 17, 18]",curated_hard_negative,dev
+challenge-dev-0014,Mày sống như chó vậy.,"[9, 10, 11, 12, 13, 14, 15]",curated_hard_negative,dev

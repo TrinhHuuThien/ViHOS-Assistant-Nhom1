@@ -25,7 +25,11 @@ async function analyze() {
   el("analyze").disabled = true;
   el("status").textContent = "Đang phân tích… Lần đầu có thể cần tải mô hình vào bộ nhớ.";
   try {
-    const data = await request("/api/predict", {text, model: "visobert_context_final"});
+    const health = await request("/api/health");
+    const names = health.available_models || [];
+    const model = names.includes("visobert_context_final") ? "visobert_context_final" : "crf_bio";
+    if (!names.includes(model)) throw new Error("Chưa có mô hình định vị. Cần CRF hoặc ViSoBERT.");
+    const data = await request("/api/predict", {text, model});
     if (!["CLEAN", "HOS"].includes(data.sentence_label) || !Array.isArray(data.spans)) throw new Error("API trả kết quả sai định dạng.");
     el("label").textContent = data.sentence_label === "HOS" ? "Có dấu hiệu thù ghét / xúc phạm" : "Chưa phát hiện cụm từ thù ghét / xúc phạm";
     el("score").textContent = Number.isFinite(data.max_hos_score) ? `Điểm HOS cao nhất: ${(100 * data.max_hos_score).toFixed(1)}% — không phải xác suất đúng của kết luận.` : "";
@@ -38,7 +42,7 @@ async function analyze() {
     el("warning").textContent = data.truncated ? "Đoạn này vượt giới hạn token của mô hình: phần cuối CHƯA được phân tích. Hãy chọn đoạn ngắn hơn; không coi kết luận là đánh giá toàn đoạn." : "";
     el("meta").textContent = `Mô hình: ${data.model} · ${data.processing_time_ms} ms`;
     el("result").hidden = false;
-    el("status").textContent = "Đã phân tích.";
+    el("status").textContent = model === "crf_bio" ? "Đã phân tích bằng CRF vì chưa có ViSoBERT cuối." : "Đã phân tích.";
   } catch (error) { el("status").textContent = error.message; }
   finally { el("analyze").disabled = false; }
 }

@@ -1,6 +1,7 @@
 param(
     [ValidateSet("cu118", "cu126", "cu128", "cpu")]
     [string]$TorchBuild = "cpu",
+    [switch]$BaselineOnly,
     [string]$PythonExe
 )
 
@@ -23,6 +24,11 @@ if (-not (Test-Path -LiteralPath $Python)) {
 if ($LASTEXITCODE -ne 0) { throw '.venv hien tai khong dung Python 3.12.' }
 & $Python -m pip install --upgrade pip
 if ($LASTEXITCODE -ne 0) { throw 'Khong nang cap duoc pip.' }
+if ($BaselineOnly) {
+    & $Python -m pip install -r requirements.txt -c constraints-runtime.txt
+    if ($LASTEXITCODE -ne 0) { throw 'Could not install baseline requirements.' }
+    return
+}
 if ($TorchBuild -eq "cpu") {
     & $Python -m pip install torch==2.7.1 --index-url https://download.pytorch.org/whl/cpu
 } else {

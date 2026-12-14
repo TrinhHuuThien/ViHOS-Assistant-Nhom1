@@ -18,5 +18,5 @@ Write-Host "==========================================================" -Foregro
     --report-file outputs\tfidf_benchmark_summary.md
 
 if ($LASTEXITCODE -ne 0) { throw "Thuc nghiem TF-IDF that bai." }
-Write-Host "`nHoan tat thuc nghiem! Ket qua da luu tai outputs\tfidf_benchmark_summary.md va outputs\model_comparison.json" -ForegroundColor Green
+Write-Host "`nHoan tat thuc nghiem! Ket qua da luu tai outputs\tfidf_benchmark_summary.md va outputs\runs\model_comparison.json" -ForegroundColor Green
 

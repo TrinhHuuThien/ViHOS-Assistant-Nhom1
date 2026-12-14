@@ -1,4 +1,10 @@
-const test = require('node:test');
+let test;
+const queued = [];
+try {
+  test = require('node:test');
+} catch {
+  test = (name, fn) => queued.push([name, fn]);
+}
 const assert = require('node:assert/strict');
 const vm = require('node:vm');
 const fs = require('node:fs');
@@ -27,3 +33,16 @@ test('right click hands exact selected text to a unique result tab', async () =>
   assert.equal(saved['selection-1'], 'Mày có mang tiền không cho tao vay với');
   assert.equal(opened.url, 'chrome-extension://test/panel.html?id=selection-1');
 });
+
+if (queued.length) {
+  (async () => {
+    for (const [name, fn] of queued) {
+      await fn();
+      console.log(`ok - ${name}`);
+    }
+    console.log(`# passed ${queued.length}/${queued.length}`);
+  })().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}

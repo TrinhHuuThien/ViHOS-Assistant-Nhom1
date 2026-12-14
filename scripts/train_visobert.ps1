@@ -20,9 +20,11 @@ $Shared = @(
 )
 if ($Experiment -in @("base", "both")) {
     & $Python @Shared --output-dir models\visobert_base
+    if ($LASTEXITCODE -ne 0) { throw 'Base training failed.' }
 }
 if ($Experiment -in @("hard-negative", "both")) {
     & $Python @Shared --output-dir models\visobert_hard_negative --hard-negative-train data\hard_negatives\train.csv
+    if ($LASTEXITCODE -ne 0) { throw 'Training failed.' }
 }
 & $Python -m src.evaluation.build_comparison --root .
 

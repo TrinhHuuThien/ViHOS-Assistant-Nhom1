@@ -51,6 +51,8 @@ def tune_threshold(
 
 
 def train(args: argparse.Namespace) -> dict[str, object]:
+    if (args.output_dir / "best").exists():
+        raise FileExistsError("Choose a new output directory to preserve existing checkpoints")
     set_seed(args.seed)
     device = torch.device("cuda" if torch.cuda.is_available() and not args.cpu else "cpu")
     use_fp16 = device.type == "cuda" and not args.no_fp16
@@ -193,13 +195,23 @@ def train(args: argparse.Namespace) -> dict[str, object]:
 
     metadata = {
         "model_name": args.model_name,
+        "learning_rate": args.learning_rate,
+        "batch_size": args.batch_size,
+        "gradient_accumulation_steps": args.gradient_accumulation_steps,
+        "effective_batch_size": args.batch_size * args.gradient_accumulation_steps,
+        "epochs": args.epochs,
+        "updates_per_epoch": updates_per_epoch,
+        "planned_updates": total_steps,
+        "optimizer_updates": int(optimizer.state[next(iter(optimizer.state))]["step"]) if optimizer.state else 0,
+        "parameters": {k: str(v) if isinstance(v, Path) else v for k,v in vars(args).items()},
+        "selected_epoch": max(history, key=lambda row: row["selection_score"])["epoch"],
         "threshold": threshold,
         "max_length": args.max_length,
         "seed": args.seed,
         "hard_negative_train": str(args.hard_negative_train) if args.hard_negative_train else None,
         "hard_negative_repeats": args.hard_negative_repeats if args.hard_negative_train else 0,
         "curriculum": args.curriculum,
-        "selection_policy": "official_dev_char_f1 - 0.10 * challenge_dev_false_positive_rate",
+        "selection_policy": ("official_dev_char_f1 - 0.10 * challenge_dev_false_positive_rate" if challenge_dev else "official_dev_char_f1"),
         "train_samples": len(train_examples),
         "device_used": str(device),
         "history": history,

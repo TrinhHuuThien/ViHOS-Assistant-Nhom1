@@ -1,0 +1,160 @@
+﻿id,text,index_spans,source,split
+hard-train-0000,mày nhớ mang tài liệu cho tao nhé,[],generated_hard_negative,train
+hard-train-0001,mày nhớ mang quyển sách cho tao nhé,[],generated_hard_negative,train
+hard-train-0002,mày nhớ mang bài tập cho tao nhé,[],generated_hard_negative,train
+hard-train-0003,mày nhớ mang máy tính cho tao nhé,[],generated_hard_negative,train
+hard-train-0004,mày nhớ mang bút cho tao nhé,[],generated_hard_negative,train
+hard-train-0005,mày nhớ mang tiền cho tao nhé,[],generated_hard_negative,train
+hard-train-0006,ông nhớ mang tài liệu cho tôi nhé,[],generated_hard_negative,train
+hard-train-0007,ông nhớ mang quyển sách cho tôi nhé,[],generated_hard_negative,train
+hard-train-0008,ông nhớ mang bài tập cho tôi nhé,[],generated_hard_negative,train
+hard-train-0009,ông nhớ mang máy tính cho tôi nhé,[],generated_hard_negative,train
+hard-train-0010,ông nhớ mang bút cho tôi nhé,[],generated_hard_negative,train
+hard-train-0011,ông nhớ mang tiền cho tôi nhé,[],generated_hard_negative,train
+hard-train-0012,cậu nhớ mang tài liệu cho tớ nhé,[],generated_hard_negative,train
+hard-train-0013,cậu nhớ mang quyển sách cho tớ nhé,[],generated_hard_negative,train
+hard-train-0014,cậu nhớ mang bài tập cho tớ nhé,[],generated_hard_negative,train
+hard-train-0015,cậu nhớ mang máy tính cho tớ nhé,[],generated_hard_negative,train
+hard-train-0016,cậu nhớ mang bút cho tớ nhé,[],generated_hard_negative,train
+hard-train-0017,cậu nhớ mang tiền cho tớ nhé,[],generated_hard_negative,train
+hard-train-0018,mày cho tao mượn tài liệu một lát được không,[],generated_hard_negative,train
+hard-train-0019,mày cho tao mượn quyển sách một lát được không,[],generated_hard_negative,train
+hard-train-0020,mày cho tao mượn bài tập một lát được không,[],generated_hard_negative,train
+hard-train-0021,mày cho tao mượn máy tính một lát được không,[],generated_hard_negative,train
+hard-train-0022,mày cho tao mượn bút một lát được không,[],generated_hard_negative,train
+hard-train-0023,mày cho tao mượn tiền một lát được không,[],generated_hard_negative,train
+hard-train-0024,ông cho tôi mượn tài liệu một lát được không,[],generated_hard_negative,train
+hard-train-0025,ông cho tôi mượn quyển sách một lát được không,[],generated_hard_negative,train
+hard-train-0026,ông cho tôi mượn bài tập một lát được không,[],generated_hard_negative,train
+hard-train-0027,ông cho tôi mượn máy tính một lát được không,[],generated_hard_negative,train
+hard-train-0028,ông cho tôi mượn bút một lát được không,[],generated_hard_negative,train
+hard-train-0029,ông cho tôi mượn tiền một lát được không,[],generated_hard_negative,train
+hard-train-0030,cậu cho tớ mượn tài liệu một lát được không,[],generated_hard_negative,train
+hard-train-0031,cậu cho tớ mượn quyển sách một lát được không,[],generated_hard_negative,train
+hard-train-0032,cậu cho tớ mượn bài tập một lát được không,[],generated_hard_negative,train
+hard-train-0033,cậu cho tớ mượn máy tính một lát được không,[],generated_hard_negative,train
+hard-train-0034,cậu cho tớ mượn bút một lát được không,[],generated_hard_negative,train
+hard-train-0035,cậu cho tớ mượn tiền một lát được không,[],generated_hard_negative,train
+hard-train-0036,tao gửi tài liệu cho mày rồi đấy,[],generated_hard_negative,train
+hard-train-0037,tao gửi quyển sách cho mày rồi đấy,[],generated_hard_negative,train
+hard-train-0038,tao gửi bài tập cho mày rồi đấy,[],generated_hard_negative,train
+hard-train-0039,tao gửi máy tính cho mày rồi đấy,[],generated_hard_negative,train
+hard-train-0040,tao gửi bút cho mày rồi đấy,[],generated_hard_negative,train
+hard-train-0041,tao gửi tiền cho mày rồi đấy,[],generated_hard_negative,train
+hard-train-0042,tôi gửi tài liệu cho ông rồi đấy,[],generated_hard_negative,train
+hard-train-0043,tôi gửi quyển sách cho ông rồi đấy,[],generated_hard_negative,train
+hard-train-0044,tôi gửi bài tập cho ông rồi đấy,[],generated_hard_negative,train
+hard-train-0045,tôi gửi máy tính cho ông rồi đấy,[],generated_hard_negative,train
+hard-train-0046,tôi gửi bút cho ông rồi đấy,[],generated_hard_negative,train
+hard-train-0047,tôi gửi tiền cho ông rồi đấy,[],generated_hard_negative,train
+hard-train-0048,tớ gửi tài liệu cho cậu rồi đấy,[],generated_hard_negative,train
+hard-train-0049,tớ gửi quyển sách cho cậu rồi đấy,[],generated_hard_negative,train
+hard-train-0050,tớ gửi bài tập cho cậu rồi đấy,[],generated_hard_negative,train
+hard-train-0051,tớ gửi máy tính cho cậu rồi đấy,[],generated_hard_negative,train
+hard-train-0052,tớ gửi bút cho cậu rồi đấy,[],generated_hard_negative,train
+hard-train-0053,tớ gửi tiền cho cậu rồi đấy,[],generated_hard_negative,train
+hard-train-0054,chiều nay mày đi lấy tài liệu với tao nhé,[],generated_hard_negative,train
+hard-train-0055,chiều nay mày đi lấy quyển sách với tao nhé,[],generated_hard_negative,train
+hard-train-0056,chiều nay mày đi lấy bài tập với tao nhé,[],generated_hard_negative,train
+hard-train-0057,chiều nay mày đi lấy máy tính với tao nhé,[],generated_hard_negative,train
+hard-train-0058,chiều nay mày đi lấy bút với tao nhé,[],generated_hard_negative,train
+hard-train-0059,chiều nay mày đi lấy tiền với tao nhé,[],generated_hard_negative,train
+hard-train-0060,chiều nay ông đi lấy tài liệu với tôi nhé,[],generated_hard_negative,train
+hard-train-0061,chiều nay ông đi lấy quyển sách với tôi nhé,[],generated_hard_negative,train
+hard-train-0062,chiều nay ông đi lấy bài tập với tôi nhé,[],generated_hard_negative,train
+hard-train-0063,chiều nay ông đi lấy máy tính với tôi nhé,[],generated_hard_negative,train
+hard-train-0064,chiều nay ông đi lấy bút với tôi nhé,[],generated_hard_negative,train
+hard-train-0065,chiều nay ông đi lấy tiền với tôi nhé,[],generated_hard_negative,train
+hard-train-0066,chiều nay cậu đi lấy tài liệu với tớ nhé,[],generated_hard_negative,train
+hard-train-0067,chiều nay cậu đi lấy quyển sách với tớ nhé,[],generated_hard_negative,train
+hard-train-0068,chiều nay cậu đi lấy bài tập với tớ nhé,[],generated_hard_negative,train
+hard-train-0069,chiều nay cậu đi lấy máy tính với tớ nhé,[],generated_hard_negative,train
+hard-train-0070,chiều nay cậu đi lấy bút với tớ nhé,[],generated_hard_negative,train
+hard-train-0071,chiều nay cậu đi lấy tiền với tớ nhé,[],generated_hard_negative,train
+hard-train-0072,mày xem giúp tao phần tài liệu này với,[],generated_hard_negative,train
+hard-train-0073,mày xem giúp tao phần quyển sách này với,[],generated_hard_negative,train
+hard-train-0074,mày xem giúp tao phần bài tập này với,[],generated_hard_negative,train
+hard-train-0075,mày xem giúp tao phần máy tính này với,[],generated_hard_negative,train
+hard-train-0076,mày xem giúp tao phần bút này với,[],generated_hard_negative,train
+hard-train-0077,mày xem giúp tao phần tiền này với,[],generated_hard_negative,train
+hard-train-0078,ông xem giúp tôi phần tài liệu này với,[],generated_hard_negative,train
+hard-train-0079,ông xem giúp tôi phần quyển sách này với,[],generated_hard_negative,train
+hard-train-0080,ông xem giúp tôi phần bài tập này với,[],generated_hard_negative,train
+hard-train-0081,ông xem giúp tôi phần máy tính này với,[],generated_hard_negative,train
+hard-train-0082,ông xem giúp tôi phần bút này với,[],generated_hard_negative,train
+hard-train-0083,ông xem giúp tôi phần tiền này với,[],generated_hard_negative,train
+hard-train-0084,cậu xem giúp tớ phần tài liệu này với,[],generated_hard_negative,train
+hard-train-0085,cậu xem giúp tớ phần quyển sách này với,[],generated_hard_negative,train
+hard-train-0086,cậu xem giúp tớ phần bài tập này với,[],generated_hard_negative,train
+hard-train-0087,cậu xem giúp tớ phần máy tính này với,[],generated_hard_negative,train
+hard-train-0088,cậu xem giúp tớ phần bút này với,[],generated_hard_negative,train
+hard-train-0089,cậu xem giúp tớ phần tiền này với,[],generated_hard_negative,train
+hard-train-0090,tao nhờ mày giữ hộ tài liệu đến mai,[],generated_hard_negative,train
+hard-train-0091,tao nhờ mày giữ hộ quyển sách đến mai,[],generated_hard_negative,train
+hard-train-0092,tao nhờ mày giữ hộ bài tập đến mai,[],generated_hard_negative,train
+hard-train-0093,tao nhờ mày giữ hộ máy tính đến mai,[],generated_hard_negative,train
+hard-train-0094,tao nhờ mày giữ hộ bút đến mai,[],generated_hard_negative,train
+hard-train-0095,tao nhờ mày giữ hộ tiền đến mai,[],generated_hard_negative,train
+hard-train-0096,tôi nhờ ông giữ hộ tài liệu đến mai,[],generated_hard_negative,train
+hard-train-0097,tôi nhờ ông giữ hộ quyển sách đến mai,[],generated_hard_negative,train
+hard-train-0098,tôi nhờ ông giữ hộ bài tập đến mai,[],generated_hard_negative,train
+hard-train-0099,tôi nhờ ông giữ hộ máy tính đến mai,[],generated_hard_negative,train
+hard-train-0100,tôi nhờ ông giữ hộ bút đến mai,[],generated_hard_negative,train
+hard-train-0101,tôi nhờ ông giữ hộ tiền đến mai,[],generated_hard_negative,train
+hard-train-0102,tớ nhờ cậu giữ hộ tài liệu đến mai,[],generated_hard_negative,train
+hard-train-0103,tớ nhờ cậu giữ hộ quyển sách đến mai,[],generated_hard_negative,train
+hard-train-0104,tớ nhờ cậu giữ hộ bài tập đến mai,[],generated_hard_negative,train
+hard-train-0105,tớ nhờ cậu giữ hộ máy tính đến mai,[],generated_hard_negative,train
+hard-train-0106,tớ nhờ cậu giữ hộ bút đến mai,[],generated_hard_negative,train
+hard-train-0107,tớ nhờ cậu giữ hộ tiền đến mai,[],generated_hard_negative,train
+hard-train-0108,tối nay mày học cùng tao không,[],generated_hard_negative,train
+hard-train-0109,tối nay ông học cùng tôi không,[],generated_hard_negative,train
+hard-train-0110,tối nay cậu học cùng tớ không,[],generated_hard_negative,train
+hard-train-0111,mày nhớ gọi cho tao sau giờ học nhé,[],generated_hard_negative,train
+hard-train-0112,ông nhớ gọi cho tôi sau giờ học nhé,[],generated_hard_negative,train
+hard-train-0113,cậu nhớ gọi cho tớ sau giờ học nhé,[],generated_hard_negative,train
+hard-train-0114,tao gặp mày ở thư viện lúc ba giờ,[],generated_hard_negative,train
+hard-train-0115,tôi gặp ông ở thư viện lúc ba giờ,[],generated_hard_negative,train
+hard-train-0116,tớ gặp cậu ở thư viện lúc ba giờ,[],generated_hard_negative,train
+hard-train-0117,mày gửi lại tài liệu cho tao khi làm xong nhé,[],generated_hard_negative,train
+hard-train-0118,mày gửi lại quyển sách cho tao khi làm xong nhé,[],generated_hard_negative,train
+hard-train-0119,mày gửi lại bài tập cho tao khi làm xong nhé,[],generated_hard_negative,train
+hard-train-0120,mày gửi lại máy tính cho tao khi làm xong nhé,[],generated_hard_negative,train
+hard-train-0121,mày gửi lại bút cho tao khi làm xong nhé,[],generated_hard_negative,train
+hard-train-0122,mày gửi lại tiền cho tao khi làm xong nhé,[],generated_hard_negative,train
+hard-train-0123,ông gửi lại tài liệu cho tôi khi làm xong nhé,[],generated_hard_negative,train
+hard-train-0124,ông gửi lại quyển sách cho tôi khi làm xong nhé,[],generated_hard_negative,train
+hard-train-0125,ông gửi lại bài tập cho tôi khi làm xong nhé,[],generated_hard_negative,train
+hard-train-0126,ông gửi lại máy tính cho tôi khi làm xong nhé,[],generated_hard_negative,train
+hard-train-0127,ông gửi lại bút cho tôi khi làm xong nhé,[],generated_hard_negative,train
+hard-train-0128,ông gửi lại tiền cho tôi khi làm xong nhé,[],generated_hard_negative,train
+hard-train-0129,cậu gửi lại tài liệu cho tớ khi làm xong nhé,[],generated_hard_negative,train
+hard-train-0130,cậu gửi lại quyển sách cho tớ khi làm xong nhé,[],generated_hard_negative,train
+hard-train-0131,cậu gửi lại bài tập cho tớ khi làm xong nhé,[],generated_hard_negative,train
+hard-train-0132,cậu gửi lại máy tính cho tớ khi làm xong nhé,[],generated_hard_negative,train
+hard-train-0133,cậu gửi lại bút cho tớ khi làm xong nhé,[],generated_hard_negative,train
+hard-train-0134,cậu gửi lại tiền cho tớ khi làm xong nhé,[],generated_hard_negative,train
+hard-train-0135,Con chó của mày tên là gì?,[],curated_hard_negative,train
+hard-train-0136,Chó nhà mày được tiêm phòng chưa?,[],curated_hard_negative,train
+hard-train-0137,Tao thấy con chó của mày chạy ngoài sân.,[],curated_hard_negative,train
+hard-train-0138,Mày cho tao xem ảnh con chó mới nuôi với.,[],curated_hard_negative,train
+hard-train-0139,Con chó này là của mày à?,[],curated_hard_negative,train
+hard-train-0140,Chó nhà tao rất thân thiện với trẻ con.,[],curated_hard_negative,train
+hard-train-0141,Mẹ mày hôm nay có ở nhà không?,[],curated_hard_negative,train
+hard-train-0142,Tao gửi quà cho mẹ mày rồi nhé.,[],curated_hard_negative,train
+hard-train-0143,Mày nhớ hỏi thăm mẹ tao giúp nhé.,[],curated_hard_negative,train
+hard-train-0144,Mẹ tao và mẹ mày cùng làm ở trường.,[],curated_hard_negative,train
+hard-train-0145,Chiều nay mẹ mày đón hai đứa mình.,[],curated_hard_negative,train
+hard-train-0146,Tao vừa gặp mẹ mày ở ngoài chợ.,[],curated_hard_negative,train
+hard-train-0147,"Trong bài học, từ ngu được dùng làm ví dụ.",[],curated_hard_negative,train
+hard-train-0148,Thầy yêu cầu không sử dụng từ mất dạy trong báo cáo.,[],curated_hard_negative,train
+hard-train-0149,Bài báo đang phân tích cách dùng từ chó trên mạng.,[],curated_hard_negative,train
+hard-train-0150,Từ khốn nạn xuất hiện trong dữ liệu nghiên cứu.,[],curated_hard_negative,train
+hard-train-0151,Câu trích dẫn có từ đồ ngu nhưng người viết không công kích ai.,[],curated_hard_negative,train
+hard-train-0152,Mô hình cần phân biệt nhắc đến từ tục và hành vi xúc phạm.,[],curated_hard_negative,train
+hard-train-0153,Tao ghét trời mưa vì đường hay tắc.,[],curated_hard_negative,train
+hard-train-0154,Mày ghét môn nào nhất trong học kỳ này?,[],curated_hard_negative,train
+hard-train-0155,Tao ghét phải dậy sớm vào cuối tuần.,[],curated_hard_negative,train
+hard-train-0156,Mày có ghét việc chờ xe buýt lâu không?,[],curated_hard_negative,train
+hard-train-0157,Nó bảo con chó chạy ra ngoài đường.,[],curated_hard_negative,train
+hard-train-0158,Mày đưa con chó vào trong nhà giúp tao.,[],curated_hard_negative,train

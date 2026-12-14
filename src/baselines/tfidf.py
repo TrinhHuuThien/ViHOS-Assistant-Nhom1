@@ -250,7 +250,8 @@ def main() -> None:
         help="Danh sach ma thuc nghiem can chay (mac dinh: chay tat ca 10 cau hinh)",
     )
     args = parser.parse_args()
-    train_tfidf(args.data_dir, args.output_dir, args.experiments)
+    from src.baselines.tfidf import train_tfidf as train_serializable
+    train_serializable(args.data_dir, args.output_dir, args.experiments)
 
 
 if __name__ == "__main__":

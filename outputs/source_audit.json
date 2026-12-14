@@ -1,0 +1,246 @@
+{
+  "splits": {
+    "vihos_train": {
+      "n": 8844,
+      "clean": 4552,
+      "gold_chars": 77410,
+      "sha256": "b225cf257b5ce7c77e275ba900ffc6fee490ae0a1936afc98e250040e418adac",
+      "normalized_overlap_challenge100": 0
+    },
+    "vihos_dev": {
+      "n": 1106,
+      "clean": 569,
+      "gold_chars": 10066,
+      "sha256": "cbc682a6fd6750de2fc79e211b07a4be63ac355110a35bd2f1a8922239534712",
+      "normalized_overlap_challenge100": 0
+    },
+    "vihos_test": {
+      "n": 1106,
+      "clean": 575,
+      "gold_chars": 9261,
+      "sha256": "0c8d09f1e9d649ac206619a717610e805001c4e74d13325f16b931ddd43c3cd8",
+      "normalized_overlap_challenge100": 0
+    },
+    "train": {
+      "n": 159,
+      "clean": 159,
+      "gold_chars": 0,
+      "sha256": "db2b26c7ce99453e21a4aab2ecaeee73b51772db99fd8ef15dc4c9f9590dd95d",
+      "normalized_overlap_challenge100": 0
+    },
+    "dev": {
+      "n": 15,
+      "clean": 10,
+      "gold_chars": 41,
+      "sha256": "f99045a36d5593343a54096689a70b71279cb21426f5c594557fa34626776358",
+      "normalized_overlap_challenge100": 0
+    },
+    "test": {
+      "n": 20,
+      "clean": 13,
+      "gold_chars": 57,
+      "sha256": "34b3a4d67ae16b6adc8e75489cfdda91a89aafec701b3287bb07b993d576a774",
+      "normalized_overlap_challenge100": 0
+    },
+    "challenge_100": {
+      "n": 100,
+      "clean": 60,
+      "gold_chars": 331,
+      "sha256": "bff253e0ce239d8b9524f4eaf987c58bfc4d894cc6d724fb0516d97c6396c342"
+    }
+  },
+  "exact_overlap": {
+    "train-dev": 0,
+    "train-test": 1,
+    "dev-test": 1
+  },
+  "examples_source": "Group-supplied predictions, gold and categories checked against the CSV.",
+  "examples": [
+    {
+      "id": "vihos-test-2",
+      "category": "partial_extra",
+      "text": "Từ lúc mấy bro cmt cực kì cl gì đấy là rất khó để ngó được cái cmt hay buồn thực sự 🙁",
+      "gold": [
+        {
+          "text": "cl",
+          "start": 26,
+          "end": 28
+        }
+      ],
+      "reported_prediction": [
+        {
+          "text": " cl",
+          "start": 25,
+          "end": 28
+        }
+      ]
+    },
+    {
+      "id": "vihos-test-13",
+      "category": "partial_extra",
+      "text": "Thối CC chỉ không ngửi đuợc thôi",
+      "gold": [
+        {
+          "text": "Thối",
+          "start": 0,
+          "end": 4
+        },
+        {
+          "text": "CC",
+          "start": 5,
+          "end": 7
+        }
+      ],
+      "reported_prediction": [
+        {
+          "text": "Thối CC",
+          "start": 0,
+          "end": 7
+        }
+      ]
+    },
+    {
+      "id": "vihos-test-60",
+      "category": "boundary_shift",
+      "text": "Đổi cờ hay kỳ gì cũng không đổi cái rẻ rách 3/ đâu nha bác :)",
+      "gold": [
+        {
+          "text": "rẻ rách 3/",
+          "start": 36,
+          "end": 46
+        }
+      ],
+      "reported_prediction": [
+        {
+          "text": " rẻ rách",
+          "start": 35,
+          "end": 43
+        }
+      ]
+    },
+    {
+      "id": "vihos-test-15",
+      "category": "boundary_shift",
+      "text": "Nguyễn Đức Ánh khôn hơn cả họ nhà m.",
+      "gold": [
+        {
+          "text": "khôn hơn cả họ nhà m",
+          "start": 15,
+          "end": 35
+        }
+      ],
+      "reported_prediction": [
+        {
+          "text": " khôn",
+          "start": 14,
+          "end": 19
+        },
+        {
+          "text": " m",
+          "start": 33,
+          "end": 35
+        }
+      ]
+    },
+    {
+      "id": "vihos-test-22",
+      "category": "false_positive_clean",
+      "text": "má hôm qua tưởng anh Tiệp đi đôi dép này chứ",
+      "gold": [],
+      "reported_prediction": [
+        {
+          "text": "má",
+          "start": 0,
+          "end": 2
+        }
+      ]
+    },
+    {
+      "id": "vihos-test-28",
+      "category": "false_positive_clean",
+      "text": "T đọc mà t tức á",
+      "gold": [],
+      "reported_prediction": [
+        {
+          "text": "T",
+          "start": 0,
+          "end": 1
+        },
+        {
+          "text": " t",
+          "start": 8,
+          "end": 10
+        }
+      ]
+    },
+    {
+      "id": "vihos-test-5",
+      "category": "missed_all",
+      "text": "Cảnh Sát GiựT Tiền = CSGT",
+      "gold": [
+        {
+          "text": "GiựT Tiền",
+          "start": 9,
+          "end": 18
+        }
+      ],
+      "reported_prediction": []
+    },
+    {
+      "id": "vihos-test-7",
+      "category": "missed_all",
+      "text": "Gia cát bị đồng bóng à",
+      "gold": [
+        {
+          "text": "đồng bóng",
+          "start": 11,
+          "end": 20
+        }
+      ],
+      "reported_prediction": []
+    },
+    {
+      "id": "vihos-test-63",
+      "category": "partial_missing",
+      "text": "Nguyễn Thuận =)) tư tưởng rừng rú gì v",
+      "gold": [
+        {
+          "text": "tư tưởng rừng rú",
+          "start": 17,
+          "end": 33
+        }
+      ],
+      "reported_prediction": [
+        {
+          "text": " rừng rú",
+          "start": 25,
+          "end": 33
+        }
+      ]
+    },
+    {
+      "id": "vihos-test-52",
+      "category": "partial_missing",
+      "text": "Con mẹ mày con linh cá lóc",
+      "gold": [
+        {
+          "text": "Con mẹ mày",
+          "start": 0,
+          "end": 10
+        },
+        {
+          "text": "con",
+          "start": 11,
+          "end": 14
+        }
+      ],
+      "reported_prediction": [
+        {
+          "text": "Con mẹ mày",
+          "start": 0,
+          "end": 10
+        }
+      ]
+    }
+  ]
+}
