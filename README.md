@@ -15,11 +15,11 @@ Giải nén vào **thư mục mới** trên Windows, giữ thư mục gốc ch�
 | [CHAY_DU_AN.md](CHAY_DU_AN.md) | Chọn thư mục checkpoint khác, chạy từng bước và xử lý khi có chỉ số lệch. |
 | [FINAL_HANDOFF.md](FINAL_HANDOFF.md) | Chuẩn bị Git, tạo gói nộp đủ trọng số và kiểm tra nội dung. |
 
-Mở [web](http://127.0.0.1:8000) hoặc [API](http://127.0.0.1:8000/docs) sau khi Uvicorn báo khởi động xong. Tại chrome://extensions bật Developer mode, chọn Load unpacked và trỏ tới extension. Bôi đen cả câu trên trang web và dùng menu chuột phải. Nếu thiếu ViSoBERT, tiện ích thông báo khi dùng CRF. API gọi đích danh mô hình thiếu sẽ trả 503.
+Mở [web](http://127.0.0.1:8000) hoặc [API](http://127.0.0.1:8000/docs) sau khi Uvicorn báo khởi động xong. Tại `chrome://extensions` bật Developer mode, chọn Load unpacked và trỏ tới thư mục `extension`. Tiện ích tự động quét bình luận trên YouTube / YouTube Studio theo lô (`POST /api/predict-batch`, kèm LRU cache — xem [filter_comment_yt.md](filter_comment_yt.md)), gắn thanh cảnh báo bên dưới và cho phép bấm “Xem cụm từ” để kiểm tra vùng bị đánh dấu mà không ẩn hay xóa bình luận gốc. Nếu thiếu ViSoBERT, tiện ích tự chuyển sang CRF. API gọi đích danh mô hình thiếu sẽ trả 503.
 
 ## Kết quả và tái lập
 
-- [Báo cáo Word](XLNNTN_Nhom01.docx) và [PDF](XLNNTN_Nhom01.pdf) gồm 19 bảng, 4 hình. Bảng 14 so sánh hai tập thử thách. Bảng 15 là đối chứng riêng với bộ mã hóa cố định.
+- [Tài liệu tiện ích YouTube](filter_comment_yt.md) mô tả luồng quét bình luận, `POST /api/predict-batch`, LRU cache và phân tầng ngưỡng hiển thị.
 - [Kết quả và nguồn](EXPERIMENT_RESULTS.md) phân biệt chỉ số nhóm đã cung cấp với các lượt chạy lại.
 - [Dữ liệu](data/README.md) nêu số mẫu, cách chia và giới hạn độc lập.
 - [Log đối chứng](outputs/paired_ablation.json) gồm ba cặp seed. Dùng lệnh trong CHAY_DU_AN.md để tính lại.

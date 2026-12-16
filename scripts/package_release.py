@@ -50,12 +50,15 @@ def selected(full=False):
         "CHAY_DU_AN.md",
         "EXPERIMENT_RESULTS.md",
         "FINAL_HANDOFF.md",
-        "XLNNTN_Nhom01.docx",
-        "XLNNTN_Nhom01.pdf",
+        "filter_comment_yt.md",
         "START.cmd",
         "BASELINES.cmd",
     ]:
         yield ROOT / name
+    for optional_doc in ("XLNNTN_Nhom01.docx", "XLNNTN_Nhom01.pdf"):
+        doc_path = ROOT / optional_doc
+        if doc_path.is_file():
+            yield doc_path
     baseline = ROOT / "models/baselines"
     if len(list(baseline.glob("tfidf_*.joblib"))) != 10 or not (baseline / "crf.joblib").exists():
         raise FileNotFoundError("Missing baselines")

@@ -8,7 +8,7 @@ from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 
 from app.model_service import ModelService
-from app.schemas import CompareRequest, PredictRequest
+from app.schemas import BatchPredictRequest, CompareRequest, PredictRequest
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -51,7 +51,19 @@ def predict(request: PredictRequest):
         raise HTTPException(status_code=400, detail=str(exc)) from exc
 
 
+@app.post("/api/predict-batch")
+def predict_batch(request: BatchPredictRequest):
+    try:
+        return {
+            "model": request.model,
+            "results": service.predict_batch(request.texts, request.model),
+        }
+    except FileNotFoundError as exc:
+        raise HTTPException(status_code=503, detail=str(exc)) from exc
+    except ValueError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+
 @app.post("/api/compare")
 def compare(request: CompareRequest):
     return {"text": request.text, "results": service.compare(request.text)}
-

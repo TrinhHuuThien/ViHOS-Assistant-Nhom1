@@ -1,0 +1,68 @@
+.vihos-yt-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+  padding: 5px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  line-height: 1.4;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.vihos-yt-bar.vihos-yt-high {
+  background: rgba(185, 28, 28, 0.12);
+  border: 1px solid rgba(185, 28, 28, 0.35);
+  color: #b91c1c;
+}
+
+.vihos-yt-bar.vihos-yt-warn {
+  background: rgba(180, 83, 9, 0.12);
+  border: 1px solid rgba(180, 83, 9, 0.35);
+  color: #b45309;
+}
+
+.vihos-yt-badge {
+  font-weight: 600;
+}
+
+.vihos-yt-note {
+  opacity: 0.85;
+  font-size: 11px;
+}
+
+.vihos-yt-btn {
+  padding: 2px 8px;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  background: transparent;
+  color: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.vihos-yt-btn:hover {
+  opacity: 0.8;
+}
+
+.vihos-yt-preview {
+  margin-top: 6px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  color: #111827;
+  font-size: 13px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.vihos-yt-preview mark {
+  background: #fecaca;
+  color: #7f1d1d;
+  border-radius: 3px;
+  padding: 0 2px;
+}

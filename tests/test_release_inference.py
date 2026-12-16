@@ -41,3 +41,14 @@ def test_release_predictions():
         assert result.status_code == 200
         assert result.json()["truncated"] is True
         assert 0 < result.json()["processed_end"] < len(long_text)
+
+        batch = client.post(
+            "/api/predict-batch",
+            json={"texts": ["Mày có mang tiền không cho tao vay với", text]},
+        )
+        assert batch.status_code == 200
+        batch_rows = batch.json()["results"]
+        assert len(batch_rows) == 2
+        assert batch_rows[0]["sentence_label"] == "CLEAN"
+        assert batch_rows[1]["sentence_label"] == "HOS"
+        assert any("ngu" in span["text"] for span in batch_rows[1]["spans"])

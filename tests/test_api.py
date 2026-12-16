@@ -58,3 +58,39 @@ def test_config_only_checkpoint_is_not_advertised(tmp_path):
     (checkpoint / "config.json").write_text("{}")
     assert "visobert_context_final" not in ModelService(tmp_path).available_models()
 
+
+def test_batch_rejects_invalid_inputs():
+    client = TestClient(app)
+    assert client.post("/api/predict-batch", json={"texts": []}).status_code == 422
+    assert client.post("/api/predict-batch", json={"texts": ["   "]}).status_code == 422
+    assert client.post("/api/predict-batch", json={"texts": ["a" * 2001]}).status_code == 422
+    assert client.post("/api/predict-batch", json={"texts": ["a"] * 33}).status_code == 422
+    assert (
+        client.post(
+            "/api/predict-batch", json={"texts": ["Xin chào"], "model": "unknown"}
+        ).status_code
+        == 400
+    )
+
+
+def test_batch_crf_and_cache():
+    client = TestClient(app)
+    if "crf_bio" not in client.get("/api/health").json()["available_models"]:
+        import pytest
+        pytest.skip("Needs CRF weights")
+    first = client.post(
+        "/api/predict-batch",
+        json={"texts": ["Xin chào", "Mày ngu quá", "Xin chào"], "model": "crf_bio"},
+    )
+    assert first.status_code == 200
+    rows = first.json()["results"]
+    assert len(rows) == 3
+    assert rows[0]["text"] == "Xin chào"
+    assert rows[2]["text"] == "Xin chào"
+    second = client.post(
+        "/api/predict-batch",
+        json={"texts": ["Xin chào"], "model": "crf_bio"},
+    )
+    assert second.status_code == 200
+    assert second.json()["results"][0]["cached"] is True
+
